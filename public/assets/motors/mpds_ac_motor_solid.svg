@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" width="132" height="88" fill="none">
+  <g transform="translate(62, 46)" fill="#0F0F0F">
+    <!-- Main Stator Body -->
+    <rect x="-34" y="-22" width="58" height="44" rx="6" />
+    <!-- Top Junction Box -->
+    <rect x="-14" y="-35" width="22" height="14" rx="2.5" />
+    <!-- Rear Fan Cowl -->
+    <path d="M -34 -20 C -47 -20 -51 -11 -51 0 C -51 11 -47 20 -34 20 Z" />
+    <!-- End-Bell & Drive Shaft -->
+    <polygon points="24,-18 34,-12 34,12 24,18" />
+    <rect x="34" y="-5.5" width="24" height="11" rx="2" />
+    <!-- Mounting Feet -->
+    <polygon points="-26,22 -32,32 -13,32 -11,22" />
+    <polygon points="7,22 5,32 24,32 18,22" />
+  </g>
+</svg>
